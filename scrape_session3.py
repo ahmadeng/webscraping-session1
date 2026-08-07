@@ -8,7 +8,6 @@ import time
 driver = webdriver.Chrome()
 search = input("چیزی که میخوای سرچ کنی رو بنویس")
 driver.get("https://www.digikala.com/search/?q="+search)
-print(driver.current_url)
 
 
 # صبر تا کارت‌ها ساخته بشن
